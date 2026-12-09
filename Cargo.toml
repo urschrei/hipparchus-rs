@@ -13,10 +13,10 @@ categories = ["science::geo", "algorithms"]
 exclude = ["tools/"]
 
 [dependencies]
-geo = "0.33.1"
+geo = "0.34.0"
 robust = "1.2.0"
 spade = "2.10"
 
 [dev-dependencies]
 geojson = "1.0.0"
-hegeltest = "0.45.5"
+hegeltest = "0.54.3"
